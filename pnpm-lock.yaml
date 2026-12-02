@@ -188,9 +188,9 @@ overrides:
   path-to-regexp@>=6.0.0 <6.3.0: ^6.3.0
   path-to-regexp@>=8.0.0 <8.4.0: ^8.4.0
   smol-toml@<1.9.0: ^1.9.0
-  tar@>=7.0.0 <7.5.21: ^7.5.21
   undici@>=5.0.0 <5.29.0: ^5.29.0
   zod@>=4.0.0 <4.6.6: ^4.6.6
+  tar@>=7.0.0 <7.5.24: ^7.5.24
 
 importers:
 
@@ -4876,10 +4876,6 @@ packages:
   tar-stream@3.1.7:
     resolution: {integrity: sha512-qJj60CXt7IU1Ffyc3NJMjh6EkuCFej46zUqJ4J7pqYlThyd9bO0XBTmcOIhSzZJVWfsLks0+nle/j538YAW9RQ==}
 
-  tar@7.5.22:
-    resolution: {integrity: sha512-MFO/QzvtAOmJbkhOaCTvbGcFN9L9b+JunIsDwaKljSOdcLMea3NJ1k9Usz/rjdfSXTq4dfzfeS7W4p4YOAAHeA==}
-    engines: {node: '>=18'}
-
   tar@7.5.24:
     resolution: {integrity: sha512-to/OxuCk5DeVONcjjODT7aeoRq5NIPPlfPc0tNML+wLlnf6u5BcJz97Uukv3pT3jzorkFhUevylkAiBr+ZmV2w==}
     engines: {node: '>=18'}
@@ -7295,7 +7291,7 @@ snapshots:
       path-to-regexp: 8.4.2
       semver: 7.5.4
       stat-mode: 0.3.0
-      tar: 7.5.22
+      tar: 7.5.24
       tinyexec: 0.3.2
       tree-kill: 1.2.2
       uid-promise: 1.0.0
@@ -9778,15 +9774,6 @@ snapshots:
     transitivePeerDependencies:
       - bare-abort-controller
       - react-native-b4a
-    optional: true
-
-  tar@7.5.22:
-    dependencies:
-      '@isaacs/fs-minipass': 4.0.1
-      chownr: 3.0.0
-      minipass: 7.1.3
-      minizlib: 3.1.0
-      yallist: 5.0.0
     optional: true
 
   tar@7.5.24:
